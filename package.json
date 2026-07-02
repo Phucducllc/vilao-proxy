@@ -1,0 +1,17 @@
+{
+  "name": "vilao-proxy",
+  "version": "1.0.0",
+  "description": "Local proxy gateway for Claude Code / Claude Desktop with Vilao API - handles model ID routing, multi-provider support, and request sanitization",
+  "main": "gateway.js",
+  "scripts": {
+    "start": "node gateway.js",
+    "setup": "node scripts/setup.js",
+    "install-service": "node scripts/install-service.js"
+  },
+  "keywords": ["claude", "proxy", "vilao", "gateway", "ai"],
+  "author": "Canamax Corp",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  // === API Configuration ===
+  // Your Vilao API key (required)
+  "apiKey": "",
+
+  // Vilao API hostname
+  "apiHost": "api.vilao.ai",
+
+  // Local proxy port
+  "port": 8787,
+
+  // === Routing Mode ===
+  // "direct" = HTTPS straight to Vilao API (recommended)
+  // "headroom" = route through local Headroom proxy (port 8786)
+  "mode": "direct",
+
+  // Headroom settings (only used when mode = "headroom")
+  "headroom": {
+    "host": "127.0.0.1",
+    "port": 8786
+  },
+
+  // === Model List ===
+  // Full model IDs with provider prefixes as shown in your Vilao dashboard
+  // Format: "provider_prefix/model-name"
+  // Multi-level prefixes supported: "provider/sub/model-name"
+  "models": [
+    "occ/claude-sonnet-4-6",
+    "occ/claude-haiku-4-5-20251001",
+    "occ/claude-opus-4-8"
+  ],
+
+  // === Claude Code Integration ===
+  // Model overrides for Claude Code settings.json
+  // Maps Claude's default model names to your prefixed versions
+  "modelOverrides": {
+    "claude-sonnet-4-6": "occ/claude-sonnet-4-6",
+    "claude-haiku-4-5-20251001": "occ/claude-haiku-4-5-20251001",
+    "claude-opus-4-8": "occ/claude-opus-4-8"
+  },
+
+  // Fallback models (tried in order if primary fails)
+  "fallbackModels": [],
+
+  // === Content Sanitization ===
+  // Patterns to sanitize in request bodies (some providers flag certain terms)
+  // Format: { "find": "regex_pattern", "replace": "replacement" }
+  "sanitizePatterns": []
+}
